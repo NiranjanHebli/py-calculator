@@ -1,0 +1,6 @@
+.venv
+__pycache__
+branding.json
+.DS_Store
+.vscode
+.gradio
